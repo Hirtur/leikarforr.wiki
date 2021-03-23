@@ -5,8 +5,8 @@
 
 3.	Hvað er e. asset? Nefndu algengar tegundir.
 
-     SVAR: asset eru packar sem eru búið að bua til fyrir fó´lk til að nóta, eins og í fyrsta verkefninu 
-     þá notuðum við asset til að fá backrunin og bílana og það, og það er lika hægt að fá assets fyrir leikmann og fleira.
+        SVAR: asset eru packar sem eru búið að bua til fyrir fó´lk til að nóta, eins og í fyrsta verkefninu 
+        þá notuðum við asset til að fá backrunin og bílana og það, og það er lika hægt að fá assets fyrir leikmann og fleira.
 
 4.	Hvað er e. game object og hvernig tengist það e. components í e. Inspector?
 
